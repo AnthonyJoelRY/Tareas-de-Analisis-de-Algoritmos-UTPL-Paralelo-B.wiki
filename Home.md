@@ -17,11 +17,11 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 
 ## 📅 Índice de semanas
 
-- [Semana 01 – Introducción y primeros ejercicios](#)
-- [Semana 02 – Recurrencias y Fibonacci](#)
-- [Semana 04 – Implementación guiada](#)
-- [Semana 06 – Análisis visual de casos](#)
-- [Semana 07 – Recurrencias](#)
+- [Semana_01 – Introducción y primeros ejercicios](#)
+- [Semana_02 – Recurrencias y Fibonacci](#)
+- [Semana_04 – Implementación guiada](#)
+- [Semana_06 – Análisis visual de casos](#)
+- [Semana_07 – Recurrencias](#)
 
 *Los enlaces serán actualizados conforme avance el curso.*
 
