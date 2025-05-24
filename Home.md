@@ -14,9 +14,6 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 - 🖼️ **Evidencias visuales**: Capturas de pantalla y recursos gráficos que apoyan la comprensión de cada tarea.
 
 ---
-
-## 📅 Índice de semanas
-
 ## 📅 Índice de semanas
 
 - [Semana 01 – Introducción y primeros ejercicios](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_01)
