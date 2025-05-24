@@ -2,7 +2,7 @@
 
 Bienvenido a la Wiki del repositorio **TareasAlgoritmos**, donde se documenta el desarrollo de las actividades prácticas realizadas durante el curso de **Análisis de Algoritmos (Paralelo B)**.
 
-Aquí encontrarás una recopilación organizada de explicaciones, análisis, capturas, pruebas de escritorio, y otros recursos que complementan el trabajo hecho en el código fuente.
+Aquí encontrarás una recopilación organizada de explicaciones, análisis, capturas, pruebas de escritorio y otros recursos que complementan el trabajo hecho en el código fuente.
 
 ---
 
@@ -17,13 +17,19 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 
 ## 📅 Índice de semanas
 
-- [Semana_01 – Introducción y primeros ejercicios](#)
-- [Semana_02 – Recurrencias y Fibonacci](#)
-- [Semana_04 – Implementación guiada](#)
-- [Semana_06 – Análisis visual de casos](#)
-- [Semana_07 – Recurrencias](#)
+## 📅 Índice de semanas
 
-*Los enlaces serán actualizados conforme avance el curso.*
+- [Semana 01 – Introducción y primeros ejercicios](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-01)
+- [Semana 02 – Recurrencias y Fibonacci](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-02)
+- [Semana 03 – Análisis de casos y funciones](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-03)
+- [Semana 04 – Implementación guiada](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-04)
+- [Semana 05 – Pruebas de escritorio y complejidad](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-05)
+- [Semana 06 – Análisis visual de casos](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-06)
+- [Semana 07 – Árbol de recursión y demostración de T(n)](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana-07)
+
+
+
+*Los enlaces se actualizarán conforme se agreguen las páginas de cada semana.*
 
 ---
 
@@ -32,5 +38,3 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 Facilitar el estudio, la revisión y la retroalimentación del desarrollo de tareas y análisis algorítmico. Es un recurso complementario al código fuente del repositorio principal.
 
 ---
-
-
