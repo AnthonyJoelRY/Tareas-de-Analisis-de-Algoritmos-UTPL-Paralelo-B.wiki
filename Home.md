@@ -15,24 +15,6 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 
 ---
 
-## 📅 Índice de semanas
-
-## 📅 Índice de semanas
-
-- [Semana 01 – Introducción y primeros ejercicios](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_01)
-- [Semana 02 – Recurrencias y Fibonacci](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_02)
-- [Semana 03 – Análisis de casos y funciones](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_03)
-- [Semana 04 – Implementación guiada](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_04)
-- [Semana 05 – Pruebas de escritorio y complejidad](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_05)
-- [Semana 06 – Análisis visual de casos](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_06)
-- [Semana 07 – Árbol de recursión y demostración de T(n)](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_07)
-
-
-
-*Los enlaces se actualizarán conforme se agreguen las páginas de cada semana.*
-
----
-
 ## ✏️ Objetivo de esta Wiki
 
 Facilitar el estudio, la revisión y la retroalimentación del desarrollo de tareas y análisis algorítmico. Es un recurso complementario al código fuente del repositorio principal.
