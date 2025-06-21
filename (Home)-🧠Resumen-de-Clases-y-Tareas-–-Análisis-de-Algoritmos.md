@@ -23,7 +23,7 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 - [Semana 05 – Pruebas de escritorio y complejidad](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_05)
 - [Semana 06 – Análisis visual de casos](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_06)
 - [Semana 07 – Árbol de recursión y demostración de T(n)](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_07)
-- [Semana 08_null – Examen Bimestral](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_8_null)
+- [Semana 08_null – Examen Bimestral](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_08_null)
 - [Semana 09 – Algoritmo de Kruskal](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_09)
 
 
