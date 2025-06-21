@@ -25,6 +25,7 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 - [Semana 07 – Árbol de recursión y demostración de T(n)](https://github.com/AnthonyJoelRY/TareasAlgoritmos/wiki/Semana_07)
 - [Semana 08_null – Examen Bimestral](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_08_null)
 - [Semana 09 – Algoritmo de Kruskal](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_09)
+- [Semana 10 – Algoritmos de Grafos](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_10)
 - [Semana 11 – Divide y Vencerás & Búsqueda Binaria](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_11)
 
 
