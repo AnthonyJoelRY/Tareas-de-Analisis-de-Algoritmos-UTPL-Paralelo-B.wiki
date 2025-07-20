@@ -27,9 +27,9 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 - [Semana 09 – Algoritmo de Kruskal](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_09)
 - [Semana 10 – Algoritmos de Grafos](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_10)
 - [Semana 11 – Divide y Vencerás & Búsqueda Binaria](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_11)
-
-
-
+- [Semana 12 – ¿Qué es la Mediana y cómo se calcula?](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_12)
+- [Semana 13 – Algoritmos Aleatorios y su Comportamiento](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_13)
+- [Semana 14 – Introducción a los Algoritmos de Monte Carlo](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_14)
 *Los enlaces se actualizarán conforme se agreguen las páginas de cada semana.*
 
 ---
