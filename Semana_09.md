@@ -121,5 +121,5 @@ public class Kruskal {
     }
 }
 ```
-### Ejcución:
+### Ejecución:
 ![Imagen de WhatsApp 2025-06-07 a las 10 35 13_7ee6f2b2](https://github.com/user-attachments/assets/0b4827b3-844d-4c73-a3ee-9669b2ce3153)
