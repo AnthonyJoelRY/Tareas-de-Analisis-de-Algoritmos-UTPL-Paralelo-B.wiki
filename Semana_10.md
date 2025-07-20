@@ -71,6 +71,9 @@ El algoritmo de **Dijkstra** permite calcular el **camino más corto** desde un 
 ### 📈 Complejidad:
 - Con cola de prioridad: **O((V + E) log V)** usando un heap binario.
 
+## Taller hecho en clase:
+![Imagen de WhatsApp 2025-07-20 a las 10 20 27_3f07864f](https://github.com/user-attachments/assets/5403d365-bc26-4315-a3a2-2d6e827e0d28)
+
 🧾 **Resumen elaborado por**: Anthony Joel Romero Yaguana  
 📅 **Fecha de actualización**: 21/06/2025  
 🎓 **Materia**: Análisis de Algoritmos - UTPL
