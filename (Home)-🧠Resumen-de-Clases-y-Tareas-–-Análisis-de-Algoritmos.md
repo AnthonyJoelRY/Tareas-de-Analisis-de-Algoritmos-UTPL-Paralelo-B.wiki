@@ -30,6 +30,8 @@ Aquí encontrarás una recopilación organizada de explicaciones, análisis, cap
 - [Semana 12 – ¿Qué es la Mediana y cómo se calcula?](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_12)
 - [Semana 13 – Algoritmos Aleatorios y su Comportamiento](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_13)
 - [Semana 14 – Introducción a los Algoritmos de Monte Carlo](https://github.com/AnthonyJoelRY/Tareas-de-Analisis-de-Algoritmos-UTPL-Paralelo-B/wiki/Semana_14)
+
+
 *Los enlaces se actualizarán conforme se agreguen las páginas de cada semana.*
 
 ---
