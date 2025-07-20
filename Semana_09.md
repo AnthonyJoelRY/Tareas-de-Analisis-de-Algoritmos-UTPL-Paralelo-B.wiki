@@ -123,3 +123,7 @@ public class Kruskal {
 ```
 ### Ejecución:
 ![Imagen de WhatsApp 2025-06-07 a las 10 35 13_7ee6f2b2](https://github.com/user-attachments/assets/0b4827b3-844d-4c73-a3ee-9669b2ce3153)
+
+### Trabajo en Clases.
+![Imagen de WhatsApp 2025-07-20 a las 14 09 47_95fc6854](https://github.com/user-attachments/assets/cbae3615-ea4e-43b4-81ac-8d39928ddaf5)
+![Imagen de WhatsApp 2025-07-20 a las 14 09 47_a9c2ba1e](https://github.com/user-attachments/assets/34f20ba5-819d-4356-8a26-cb4418e9346f)
