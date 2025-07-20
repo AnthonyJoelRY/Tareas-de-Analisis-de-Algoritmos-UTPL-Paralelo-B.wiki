@@ -164,3 +164,5 @@ public class MergeSort {
 ### Resultado:
 <img width="749" height="689" alt="image" src="https://github.com/user-attachments/assets/66a0141a-6f87-4892-b16e-52bee6e63c52" />
 
+### Taller QuickSort:
+https://utpl-my.sharepoint.com/:x:/g/personal/ajromero12_utpl_edu_ec/EQkTVNT8FJ9Bh4KZXht_rQYBjjaKCyQTDCgMy_51JU7MSQ?e=hfTv1q
